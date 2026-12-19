@@ -2,7 +2,7 @@
 Django settings for the EventHub backend.
 
 Configuration that changes between environments is read from environment
-variables so no secrets are committed to Git (see .env.example).
+variables so no secrets are committed to Git (see .env).
 """
 import os
 from datetime import timedelta
